@@ -5,12 +5,13 @@ Lab task: a small GPT (decoder-only transformer) built step by step in PyTorch, 
 
 ## Files
 - `gpt2_from_scratch.ipynb` - the full notebook with outputs (data, bigram baseline, self-attention, GPT, training, generation)
+- `gpt.py` - the same GPT model as a single script (`python gpt.py`)
 - `input.txt` - Tiny Shakespeare dataset
 
 ## What's inside
 1. Character-level tokenizer and train/val split
 2. Bigram language model as a baseline
-3. Self-attention math trick (averaging, masking with tril, softmax, scaled attention)
+3. Self-attention math trick (averaging, masking with tril, softmax, scaled attention) and layer norm
 4. GPT model: multi-head attention, feed forward, residual connections, layer norm, dropout
 5. Training loop and text generation
 
